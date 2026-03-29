@@ -1,4 +1,4 @@
-# Part B: Guess the Number Game
+# Task B: Guess the Number Game
 
 This project is an interactive browser game built as part of the E-Cell RGPV Tech Department recruitment process.
 
@@ -15,7 +15,7 @@ An interactive browser game where the user attempts to guess a randomly generate
 ## Project Structure
 
 ```text
-partB/
+TaskB/
 ├── game.html       # UI for the Guess the Number game
 ├── game.css        # Specific styling for the game board
 └── game.js         # Game logic and state management
